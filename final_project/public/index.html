@@ -1,0 +1,67 @@
+            <div style="margin-top:2em;">
+                <h3>Find books by title</h3>
+                <form id="titleForm">
+                    <input type="text" id="titleInput" placeholder="Book title" required>
+                    <button type="submit">Search</button>
+                </form>
+                <ul id="titleResults"></ul>
+            </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express Book Reviews</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Express Book Reviews</h1>
+        <nav>
+            <button id="loginBtn">Login</button>
+            <button id="logoutBtn" style="display:none;">Logout</button>
+        </nav>
+    </header>
+    <main>
+        <section id="books">
+            <h2>Book List</h2>
+            <ul id="bookList"></ul>
+            <div style="margin-top:2em;">
+                <h3>Find books by author</h3>
+                <form id="authorForm">
+                    <input type="text" id="authorInput" placeholder="Author name" required>
+                    <button type="submit">Search</button>
+                </form>
+                <ul id="authorResults"></ul>
+            </div>
+        </section>
+        <section id="reviews" style="display:none;">
+            <h2>Book Reviews</h2>
+            <div id="reviewContent"></div>
+            <form id="reviewForm" style="display:none;">
+                <textarea id="reviewText" placeholder="Write your review..."></textarea>
+                <button type="submit">Submit Review</button>
+            </form>
+        </section>
+        <section id="loginSection" style="display:none;">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <div id="loginError" style="color:red;"></div>
+            <hr>
+            <h2>Register</h2>
+            <form id="registerForm">
+                <input type="text" id="regUsername" placeholder="Username" required>
+                <input type="password" id="regPassword" placeholder="Password" required>
+                <button type="submit">Register</button>
+            </form>
+            <div id="registerError" style="color:red;"></div>
+            <div id="registerSuccess" style="color:green;"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

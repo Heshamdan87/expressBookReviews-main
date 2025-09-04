@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+header { background: #333; color: #fff; padding: 1em; }
+nav button { margin-right: 1em; }
+main { padding: 2em; }
+section { margin-bottom: 2em; background: #fff; padding: 1em; border-radius: 5px; }
+h2 { margin-top: 0; }
+#bookList li { cursor: pointer; padding: 0.5em; border-bottom: 1px solid #eee; }
+#bookList li:hover { background: #e0e0e0; }
+#reviewForm textarea { width: 100%; height: 60px; margin-bottom: 1em; }
+#reviewForm button { padding: 0.5em 1em; }
