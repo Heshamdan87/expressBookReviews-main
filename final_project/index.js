@@ -14,7 +14,7 @@ app.use("/customer", session({secret: "fingerprint_customer", resave: true, save
 const jwt = require('jsonwebtoken');
 const JWT_SECRET = 'your_jwt_secret_key';
 
-app.use("/customer/auth/*", function (req, res, next) {
+app.use("/customer/auth", function (req, res, next) {
 	const authHeader = req.headers['authorization'];
 	if (!authHeader) {
 		return res.status(401).json({ message: 'Missing Authorization header' });
