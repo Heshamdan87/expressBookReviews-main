@@ -54,6 +54,17 @@ public_users.get('/books/:isbn', function (req, res) {
     res.status(404).json({ message: "Book not found" });
   }
 });
+
+// Get book reviews based on ISBN (for /books/:isbn/review)
+public_users.get('/books/:isbn/review', function (req, res) {
+  const isbn = req.params.isbn;
+  const book = books[isbn];
+  if (book) {
+    res.json(book.reviews);
+  } else {
+    res.status(404).json({ message: "Book not found" });
+  }
+});
 public_users.post('/login', function (req, res) {
   const { username, password } = req.body;
   const user = users.find(u => u.username === username && u.password === password);
